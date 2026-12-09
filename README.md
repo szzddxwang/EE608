@@ -34,7 +34,5 @@ For a single study, use `--study` with `annual`, `households`, `full`, `sensitiv
 
 ## Data credits
 
-- [AMPds2 electricity data](https://doi.org/10.7910/DVN/FIE0S4) by Makonin et al. The ZIP includes the full electricity table in gzip format. [Source paper](https://doi.org/10.1038/sdata.2016.37)
-- [UMass Smart*](https://traces.cs.umass.edu/docs/traces/smartstar/) by Barker et al. The ZIP includes the complete 2016 days used in the project.
-
-Both datasets are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [AMPds2 electricity data](https://doi.org/10.7910/DVN/FIE0S4) by Makonin et al. The ZIP includes the full electricity table in gzip format. [Source paper](https://doi.org/10.1038/sdata.2016.37) · [License](https://creativecommons.org/licenses/by/4.0/)
+- [UMass Smart*](https://traces.cs.umass.edu/docs/traces/smartstar/) by Barker et al. The ZIP includes the complete 2016 days used in the project. [License](https://creativecommons.org/licenses/by/4.0/)
