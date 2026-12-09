@@ -2,7 +2,7 @@
 
 Household battery scheduling with value feedback and a cumulative-cost constraint.
 
-Author: Junbo Wang
+Junbo Wang
 
 ## Setup
 
