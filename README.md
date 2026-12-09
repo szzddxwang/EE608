@@ -4,17 +4,18 @@ Junbo Wang
 
 This project studies when a home battery should charge from the grid and when it should power the home. The experiments use measured household demand to compare a simple tariff rule, value feedback, and two methods that protect part of the savings already earned.
 
-## Run the project
+## Download and run
 
-Please run these commands from the repository folder. The experiments used Python 3.13.7.
+Download [EE608-with-data.zip](https://github.com/szzddxwang/EE608/releases/download/project-data-v1/EE608-with-data.zip) from GitHub Releases. It contains the code and all three prepared data files used in the project, so you can run the experiments right after installing the dependencies. The package is about 280 MB. See `DATA-SOURCES.md` inside the ZIP for the original sources and file checksums.
+
+Please unzip the package and run these commands from the `EE608` folder. The experiments used Python 3.13.7.
 
 ```bash
 python -m pip install -r requirements.txt
-python code/prepare_data.py
 python code/main.py
 ```
 
-The first run downloads about 700 MB of input data. The preparation script reuses files already in `data/`. The default command runs the Canadian annual study. To run all the experiments, use the command below. It can take several hours.
+The default command runs the Canadian annual study. Use `--study all` to run every experiment. It can take several hours.
 
 ```bash
 python code/main.py --study all
@@ -22,7 +23,9 @@ python code/main.py --study all
 
 For a single study, use `--study` with `annual`, `households`, `full`, `sensitivity`, `homes`, or `resolution`. Use `--study figures` to redraw plots from existing results. Tables go in `results/`, and plots go in `figures/`.
 
-If the automatic AMPds2 download fails, download `Electricity_P.csv` and give its path to the preparation script. [AMPds2 dataset on Harvard Dataverse](https://doi.org/10.7910/DVN/FIE0S4)
+### If you cloned the code
+
+Copy the `data/` folder from the ZIP into the repository. You can also run `python code/prepare_data.py` to download and prepare the original inputs. If the AMPds2 download fails, download `Electricity_P.csv` and give its path to the script. [AMPds2 dataset on Harvard Dataverse](https://doi.org/10.7910/DVN/FIE0S4)
 
 ```bash
 python code/prepare_data.py --ampds-file "path/to/Electricity_P.csv"
