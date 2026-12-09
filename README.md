@@ -6,7 +6,7 @@ This project studies when a home battery should charge from the grid and when it
 
 ## Download and run
 
-Download [EE608-with-data.zip](https://github.com/szzddxwang/EE608/releases/download/project-data-v1/EE608-with-data.zip) from GitHub Releases. It contains the code and all three prepared data files used in the project, so you can run the experiments right after installing the dependencies. The package is about 280 MB.
+Download [EE608-with-data.zip](https://github.com/szzddxwang/EE608/releases/latest/download/EE608-with-data.zip) from GitHub Releases. It contains the code and all three prepared data files used in the project, so you can run the experiments right after installing the dependencies. The package is about 280 MB.
 
 Please unzip the package and run these commands from the `EE608` folder. The experiments used Python 3.13.7.
 
